@@ -4,12 +4,10 @@ DOMAIN-SUFFIX,1pondo.tv
 DOMAIN-SUFFIX,3xplanet.net
 DOMAIN-SUFFIX,aventertainments.com
 DOMAIN-SUFFIX,caribbeancom.com
-DOMAIN-SUFFIX,costco.com
 DOMAIN-SUFFIX,cospuri.com
 DOMAIN-SUFFIX,fansly.com
 DOMAIN-SUFFIX,fellatiojapan.com
 DOMAIN-SUFFIX,fetisale.com
-DOMAIN-SUFFIX,fsm.name
 DOMAIN-SUFFIX,heydouga.com
 DOMAIN-SUFFIX,heyzo.com
 DOMAIN-SUFFIX,javdb.com
@@ -18,18 +16,11 @@ DOMAIN-SUFFIX,javfree.me
 DOMAIN-SUFFIX,javlibrary.com
 DOMAIN-SUFFIX,jvrporn.com
 DOMAIN-SUFFIX,onahodouga.com
-DOMAIN-SUFFIX,pornhub.com
-DOMAIN-SUFFIX,phncdn.com
 DOMAIN-SUFFIX,sehuatang.net
-DOMAIN-SUFFIX,spankbang.com
 DOMAIN-SUFFIX,sb-cd.com
 DOMAIN-SUFFIX,supjav.com
 DOMAIN-SUFFIX,tokyo-hot.com
-DOMAIN-SUFFIX,xvideos.com
-DOMAIN-SUFFIX,xvideos-cdn.com
 DOMAIN-SUFFIX,ypth.org
-# Game - Pokemon TCGP
-DOMAIN-SUFFIX,pokemon-webapi.appspot.com
 #
 DOMAIN-KEYWORD,btsow
 DOMAIN-SUFFIX,cilisousuo.com
@@ -51,4 +42,5 @@ DOMAIN-SUFFIX,amytele.net
 DOMAIN-SUFFIX,duyaoss.com
 DOMAIN-KEYWORD,flyingbird
 DOMAIN-SUFFIX,mojie.cyou
+DOMAIN-SUFFIX,wd-gold.com
 DOMAIN-KEYWORD,xlinkworld
